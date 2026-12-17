@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REVO ESPORT</title>
+  <style>
+    :root {
+      --bg: #07090f;
+      --card: rgba(14, 19, 32, 0.88);
+      --border: rgba(0, 240, 255, 0.25);
+      --accent: #00f0ff;
+      --accent-2: #ff2e63;
+      --text: #f3f6fc;
+      --muted: #a3b1cc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      color: var(--text);
+      /* Background nền tối + hiệu ứng neon + logo mờ phía sau */
+      background:
+        radial-gradient(circle at 15% 15%, rgba(0, 240, 255, 0.16), transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(255, 46, 99, 0.14), transparent 40%),
+        var(--bg);
+    }
+
+    .board {
+      position: relative;
+      width: min(860px, 100%);
+      background: linear-gradient(180deg, rgba(16, 22, 36, 0.94), rgba(8, 11, 20, 0.96));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px 28px;
+      box-shadow: 0 0 40px rgba(0, 240, 255, 0.12), 0 20px 50px rgba(0, 0, 0, 0.6);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    /* Viền sáng góc trên */
+    .board::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--accent), var(--accent-2), transparent);
+    }
+
+    .logo-wrap {
+      margin-bottom: 18px;
+    }
+
+    .logo-wrap img {
+      max-width: 340px;
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 0 18px rgba(0, 240, 255, 0.35));
+    }
+
+    .contact {
+      margin: 0 auto 28px;
+      padding: 14px 20px;
+      max-width: 420px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+    }
+
+    .contact-title {
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .contact a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.2s ease;
+    }
+
+    .contact a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+
+    .box {
+      background: var(--card);
+      border: 1px solid rgba(0, 240, 255, 0.22);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: inset 0 0 20px rgba(0, 240, 255, 0.03);
+    }
+
+    .box h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .box ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .box li {
+      font-size: 1rem;
+      color: var(--text);
+      padding: 6px 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 8px;
+      border-left: 3px solid var(--accent-2);
+    }
+
+    .box.achievements li {
+      border-left-color: #facc15;
+    }
+
+    .thanks {
+      margin-top: 8px;
+      font-style: italic;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    @media (max-width: 520px) {
+      .board {
+        padding: 24px 16px 20px;
+      }
+      .box {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <!-- Logo REVO ESPORT -->
+    <div class="logo-wrap">
+      <!-- Đổi tên file ảnh nếu bạn lưu logo bằng tên khác -->
+      <img src="1000003248.jpg" alt="REVO ESPORT" />
+    </div>
+
+    <!-- Liên hệ chủ team -->
+    <div class="contact">
+      <div class="contact-title">LIÊN HỆ CHỦ TEAM:</div>
+      <a href="https://tiktok.com/@hvdepzai10" target="_blank" rel="noopener noreferrer">
+        tiktok.com/@hvdepzai10
+      </a>
+    </div>
+
+    <!-- 2 khung nhỏ -->
+    <div class="grid">
+      <div class="box">
+        <h2>Giới Thiệu Đội Tuyển</h2>
+        <ul>
+          <li>🐍 Quân sp S1TG</li>
+          <li>🐕 Hùng Xayne occho</li>
+          <li>🦎 Cường tanker S1TG</li>
+          <li>🦖 Vinh sniper ngang MT7</li>
+        </ul>
+      </div>
+
+      <div class="box achievements">
+        <h2>Thành Tích</h2>
+        <ul>
+          <li>🏆 Vô địch cus cỏ CPR 50Đ 4K</li>
+          <li>🏆 Top 1 cus cỏ 4K</li>
+          <li>⚰️ Gãy phòng giải</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Lời cảm ơn -->
+    <p class="thanks">Cảm ơn bạn đã tốn thời gian đọc</p>
+  </div>
+</body>
+</html>
